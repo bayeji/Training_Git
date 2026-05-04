@@ -1,4 +1,4 @@
-Hello world
+Version B
 Modification check
 new3
 à stasher 2modif sur master
