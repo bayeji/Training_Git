@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 Version B
+=======
+Version A
+>>>>>>> feature-branch
 Modification check
 new3
-à stasher 2modif sur master
+à stasher 2
